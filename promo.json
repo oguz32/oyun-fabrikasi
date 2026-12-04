@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "studio": "Oguzz Games",
+  "games": [
+    {
+      "id": "6824476513",
+      "bundle": "com.lugatgame.lugat",
+      "slug": "lugat",
+      "name_en": "LÜGAT",
+      "name_tr": "LÜGAT",
+      "tagline_en": "A daily word puzzle trip",
+      "tagline_tr": "Her gün yeni bir kelime turu",
+      "icon_url": "https://oguz32.github.io/oyun-fabrikasi/promo/lugat.png",
+      "live": true
+    },
+    {
+      "id": "6822408254",
+      "bundle": "com.kalegame.karamuhur",
+      "slug": "kale",
+      "name_en": "KALE",
+      "name_tr": "KALE",
+      "tagline_en": "Offline fantasy castle siege",
+      "tagline_tr": "Çevrimdışı fantastik kale savunması",
+      "icon_url": "https://oguz32.github.io/oyun-fabrikasi/promo/kale.png",
+      "live": true
+    },
+    {
+      "id": "6841470650",
+      "bundle": "com.simitcigame.tycoon",
+      "slug": "bagel",
+      "name_en": "Bagel Tycoon!",
+      "name_tr": "Simitçi Tycoon",
+      "tagline_en": "From one tray to a bakery empire!",
+      "tagline_tr": "Tek tabladan fırın zincirine!",
+      "icon_url": "https://oguz32.github.io/oyun-fabrikasi/promo/bagel.png",
+      "live": true
+    },
+    {
+      "id": "6819363927",
+      "bundle": "com.gulpogame.soccer",
+      "slug": "gulpo_soccer",
+      "name_en": "Gulpo Soccer",
+      "name_tr": "Gulpo Futbol",
+      "tagline_en": "Fold your phone, score the goal",
+      "tagline_tr": "Telefonu katla, golü at",
+      "icon_url": "https://oguz32.github.io/oyun-fabrikasi/promo/gulpo_soccer.png",
+      "live": true
+    },
+    {
+      "id": "6819364028",
+      "bundle": "com.gulpogame.tennis",
+      "slug": "gulpo_tennis",
+      "name_en": "Gulpo Tennis",
+      "name_tr": "Gulpo Tenis",
+      "tagline_en": "Fold your phone, return the ball",
+      "tagline_tr": "Telefonu katla, topu karşıla",
+      "icon_url": "https://oguz32.github.io/oyun-fabrikasi/promo/gulpo_tennis.png",
+      "live": true
+    },
+    {
+      "id": "6818272507",
+      "bundle": "com.gulpogame.gulpo",
+      "slug": "gulpo_hockey",
+      "name_en": "Gulpo Hockey",
+      "name_tr": "Gulpo Hokey",
+      "tagline_en": "Fold your phone to bite",
+      "tagline_tr": "Telefonunu katla, ısır!",
+      "icon_url": "https://oguz32.github.io/oyun-fabrikasi/promo/gulpo_hockey.png",
+      "live": true
+    },
+    {
+      "id": "6840546533",
+      "bundle": "com.kilimgame.colorweave",
+      "slug": "weave",
+      "name_en": "Weave Out!",
+      "name_tr": "Kilim Doku!",
+      "tagline_en": "Weave Anatolian motifs thread by thread",
+      "tagline_tr": "Anadolu motiflerini ip ip doku",
+      "icon_url": "https://oguz32.github.io/oyun-fabrikasi/promo/weave.png",
+      "live": false
+    }
+  ]
+}
